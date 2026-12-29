@@ -1,0 +1,47 @@
+{
+  "measuredDate": "29 December 2026",
+  "repeatCount": 5,
+  "slideCount": 21,
+  "toolMeasurements": [
+    {
+      "toolName": "slidemachina",
+      "toolVersion": "1.5.0",
+      "loadMilliseconds": 129.87480799999685,
+      "slideChangeMilliseconds": 22.959893999992346,
+      "developmentSeconds": 0.7734216379999999,
+      "buildSeconds": 0.7476159240000015,
+      "outputMegabytes": 0.6527471542358398,
+      "pdfExportSeconds": 0.9914986280000012
+    },
+    {
+      "toolName": "reveal.js",
+      "toolVersion": "6.0.2",
+      "loadMilliseconds": 131.46115900000586,
+      "slideChangeMilliseconds": 16.042417000004207,
+      "developmentSeconds": 0.4675349270000006,
+      "buildSeconds": 0.3098647869999986,
+      "outputMegabytes": 1.7651453018188477,
+      "pdfExportSeconds": 22.915500505000004
+    },
+    {
+      "toolName": "Slidev",
+      "toolVersion": "53.6.0",
+      "loadMilliseconds": 261.0330370000156,
+      "slideChangeMilliseconds": 20.393945000017993,
+      "developmentSeconds": 2.6352992269999813,
+      "buildSeconds": 1.7676070469999976,
+      "outputMegabytes": 1.8034086227416992,
+      "pdfExportSeconds": 3.528494148000027
+    },
+    {
+      "toolName": "open-slide",
+      "toolVersion": "2.6.0",
+      "loadMilliseconds": 250.5823570000066,
+      "slideChangeMilliseconds": 25.35382099999697,
+      "developmentSeconds": 2.729082263000018,
+      "buildSeconds": 0.8581943899999896,
+      "outputMegabytes": 1.7878923416137695,
+      "pdfExportSeconds": null
+    }
+  ]
+}
